@@ -1,3 +1,4 @@
+
 from logging.config import fileConfig
 
 from alembic import context
@@ -5,6 +6,8 @@ from alembic import context
 from backend.core.config import settings
 from backend.database.base import Base
 from backend.database.engine import engine
+
+import backend.models
 
 
 config = context.config
