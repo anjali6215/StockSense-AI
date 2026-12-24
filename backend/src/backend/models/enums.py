@@ -111,3 +111,10 @@ class BatchDiscountStatus(str, Enum):
     ACTIVE = "ACTIVE"
     EXPIRED = "EXPIRED"
     CANCELLED = "CANCELLED"
+    
+class ReturnItemCondition(str, Enum):
+    RESALABLE = "RESALABLE"
+    DAMAGED = "DAMAGED"
+    EXPIRED = "EXPIRED"
+    OPENED = "OPENED"
+    OTHER = "OTHER"

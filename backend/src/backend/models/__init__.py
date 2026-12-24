@@ -12,6 +12,11 @@ from backend.models.product_supplier import ProductSupplier
 from backend.models.inventory_batch import InventoryBatch
 from backend.models.stock_movement import StockMovement
 
+from backend.models.sale import Sale
+from backend.models.sale_item import SaleItem
+from backend.models.sale_return import SaleReturn
+from backend.models.sale_return_item import SaleReturnItem
+
 
 __all__ = [
     "Organization",
@@ -24,4 +29,8 @@ __all__ = [
     "ProductSupplier",
     "InventoryBatch",
     "StockMovement",
+    "Sale",
+    "SaleItem",
+    "SaleReturn",
+    "SaleReturnItem",
 ]
